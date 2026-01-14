@@ -1,0 +1,428 @@
+Navigating to LED Asset site...
+Found Potential Captcha: 775463
+Filling search criteria...
+Clicking Search...
+Found 52 total rows.
+Row Text: รายการทรัพย์	หมายเลขคดีแดง
+Row Text: มุมมองค้นหา 	 ---เลือกรายการ---- ค้นหาทรัพย์จากรูปแผนที่
+Row Text: หน่วยงานที่ขาย 	 -- กระบี่ กรุงเทพ กองล้มละลาย 1 กรุงเทพ กองล้มละลาย 2 กรุงเทพ กองล้มละลาย 3 กรุงเทพ
+Row Text: จังหวัด 	
+Row Text: เขต/อำเภอ 	
+Row Text: แขวง/ตำบล 	
+Row Text: ประเภททรัพย์ 	 ทุกประเภท ที่ดินว่างเปล่า หุ้น หน่วยลงทุน พันธบัตร ใบสำคัญ สลากออมสิน สลากออมทรัพย์ ห
+Row Text: ชื่อโจทก์ 	
+Row Text: วันประมูล	   
+Row Text: ช่วงราคาต่ำสุด 	
+Row Text: ช่วงราคาสูงสุด 	
+Row Text: ขนาดเนื้อที่ 	 เท่ากับ น้อยกว่า มากกว่า 		ไร่
+Row Text: ขนาดเนื้อที่ 	 เท่ากับ น้อยกว่า มากกว่า 		งาน
+Row Text: ขนาดเนื้อที่ 	 เท่ากับ น้อยกว่า มากกว่า 		ตร.วา/ตร.ม.
+Row Text: รหัสยืนยัน  453664	  
+Row Text:   ค้นหา      
+Row Text:  ประเมินความพึงพอใจการใช้ระบบค้นหาทรัพย์ประกาศขายทอดตลาด
+Row Text: หมายเหตุ รายการทรัพย์ที่มีสีแดง คือ ทรัพย์ที่ขายได้หรือจะไม่มีการขายเนื่องจากงดหรือถอนการบังคับคดี
+Row Text:  	 หน้าที่ 1/283 	 1 2 3 4 5  
+Row Text: ล๊อตที่ - ชุดที่ 	 ลำดับที่ การขาย 	 หมายเลขคดี 	 ประเภททรัพย์ 	 ขนาด 	 ราคาประเมิน 	 ตำบล 	 อำเภอ 	
+Row Text: ไร่ 	 งาน 	 ตร.วา
+Row Text: LOM 16/68 - -	24 - 1	ล.4524/2563	ที่ดินพร้อมสิ่งปลูกสร้าง	0	1	3.7	3,818,000.00 	 ทับยาว	 ลาดกระบัง	 
+Row Text: LOM 17/68 - -	9 - 1	ล.11986/2550	ที่ดินว่างเปล่า	0	0	91	910,000.00 	 ลำปลาทิว	 ลาดกระบัง	 กรุงเทพมหา
+Row Text: LOM 17/68 - -	11 - 1	ล.116/2550	ที่ดินว่างเปล่า	0	1	2	2,472,000.00 	 หนองค้างพลู	 หนองแขม	 กรุงเทพมห
+Row Text: LOM 17/68 - -	11 - 1	ล.116/2550	ที่ดินว่างเปล่า	0	1	4	2,472,000.00 	 หนองค้างพลู	 หนองแขม	 กรุงเทพมห
+Row Text: LOM 17/68 - -	11 - 1	ล.116/2550	ที่ดินว่างเปล่า	0	1	3	2,472,000.00 	 หนองค้างพลู	 หนองแขม	 กรุงเทพมห
+Found 5 valid asset rows.
+Found 5 valid asset rows.
+Forms found: [
+  {
+    "name": "webForm",
+    "action": "https://asset.led.go.th/newbidreg/default.asp",
+    "inputs": []
+  },
+  {
+    "name": "webFormp",
+    "action": "https://asset.led.go.th/newbidreg/default.asp",
+    "inputs": [
+      {
+        "name": "page",
+        "value": "1"
+      },
+      {
+        "name": "region_name",
+        "value": ""
+      },
+      {
+        "name": "province",
+        "value": "กรุงเทพมหานคร"
+      },
+      {
+        "name": "ampur",
+        "value": ""
+      },
+      {
+        "name": "tumbol",
+        "value": ""
+      },
+      {
+        "name": "asset_type",
+        "value": ""
+      },
+      {
+        "name": "person1",
+        "value": ""
+      },
+      {
+        "name": "bid_date",
+        "value": ""
+      },
+      {
+        "name": "price_begin",
+        "value": ""
+      },
+      {
+        "name": "price_end",
+        "value": ""
+      },
+      {
+        "name": "rai_if",
+        "value": "1"
+      },
+      {
+        "name": "rai",
+        "value": ""
+      },
+      {
+        "name": "quaterrai_if",
+        "value": "1"
+      },
+      {
+        "name": "quaterrai",
+        "value": ""
+      },
+      {
+        "name": "wa_if",
+        "value": "1"
+      },
+      {
+        "name": "Wa",
+        "value": ""
+      },
+      {
+        "name": "search",
+        "value": "ok"
+      }
+    ]
+  },
+  {
+    "name": "webForm1",
+    "action": "https://asset.led.go.th/newbidreg/default.asp",
+    "inputs": [
+      {
+        "name": "page",
+        "value": "1"
+      },
+      {
+        "name": "region_name",
+        "value": ""
+      },
+      {
+        "name": "province",
+        "value": "กรุงเทพมหานคร"
+      },
+      {
+        "name": "ampur",
+        "value": ""
+      },
+      {
+        "name": "tumbol",
+        "value": ""
+      },
+      {
+        "name": "asset_type",
+        "value": ""
+      },
+      {
+        "name": "person1",
+        "value": ""
+      },
+      {
+        "name": "bid_date",
+        "value": ""
+      },
+      {
+        "name": "price_begin",
+        "value": ""
+      },
+      {
+        "name": "price_end",
+        "value": ""
+      },
+      {
+        "name": "rai_if",
+        "value": "1"
+      },
+      {
+        "name": "rai",
+        "value": ""
+      },
+      {
+        "name": "quaterrai_if",
+        "value": "1"
+      },
+      {
+        "name": "quaterrai",
+        "value": ""
+      },
+      {
+        "name": "wa_if",
+        "value": "1"
+      },
+      {
+        "name": "Wa",
+        "value": ""
+      },
+      {
+        "name": "search",
+        "value": "ok"
+      }
+    ]
+  },
+  {
+    "name": "webForm2",
+    "action": "https://asset.led.go.th/newbidreg/default.asp",
+    "inputs": [
+      {
+        "name": "page",
+        "value": "2"
+      },
+      {
+        "name": "region_name",
+        "value": ""
+      },
+      {
+        "name": "province",
+        "value": "กรุงเทพมหานคร"
+      },
+      {
+        "name": "ampur",
+        "value": ""
+      },
+      {
+        "name": "tumbol",
+        "value": ""
+      },
+      {
+        "name": "asset_type",
+        "value": ""
+      },
+      {
+        "name": "person1",
+        "value": ""
+      },
+      {
+        "name": "bid_date",
+        "value": ""
+      },
+      {
+        "name": "price_begin",
+        "value": ""
+      },
+      {
+        "name": "price_end",
+        "value": ""
+      },
+      {
+        "name": "rai_if",
+        "value": "1"
+      },
+      {
+        "name": "rai",
+        "value": ""
+      },
+      {
+        "name": "quaterrai_if",
+        "value": "1"
+      },
+      {
+        "name": "quaterrai",
+        "value": ""
+      },
+      {
+        "name": "wa_if",
+        "value": "1"
+      },
+      {
+        "name": "Wa",
+        "value": ""
+      },
+      {
+        "name": "search",
+        "value": "ok"
+      }
+    ]
+  },
+  {
+    "name": "webForm3",
+    "action": "https://asset.led.go.th/newbidreg/default.asp",
+    "inputs": [
+      {
+        "name": "page",
+        "value": "3"
+      },
+      {
+        "name": "region_name",
+        "value": ""
+      },
+      {
+        "name": "province",
+        "value": "กรุงเทพมหานคร"
+      },
+      {
+        "name": "ampur",
+        "value": ""
+      },
+      {
+        "name": "tumbol",
+        "value": ""
+      },
+      {
+        "name": "asset_type",
+        "value": ""
+      },
+      {
+        "name": "person1",
+        "value": ""
+      },
+      {
+        "name": "bid_date",
+        "value": ""
+      },
+      {
+        "name": "price_begin",
+        "value": ""
+      },
+      {
+        "name": "price_end",
+        "value": ""
+      },
+      {
+        "name": "rai_if",
+        "value": "1"
+      },
+      {
+        "name": "rai",
+        "value": ""
+      },
+      {
+        "name": "quaterrai_if",
+        "value": "1"
+      },
+      {
+        "name": "quaterrai",
+        "value": ""
+      },
+      {
+        "name": "wa_if",
+        "value": "1"
+      },
+      {
+        "name": "Wa",
+        "value": ""
+      },
+      {
+        "name": "search",
+        "value": "ok"
+      }
+    ]
+  }
+]
+Sample Assets: [
+  {
+    "raw": "LOM 16/68 - -\t24 - 1\tล.4524/2563\tที่ดินพร้อมสิ่งปล...",
+    "onclick": "javascript:document.web1.submit();",
+    "hrefs": [],
+    "columns": [
+      "LOM 16/68 - -",
+      "24 - 1",
+      "ล.4524/2563",
+      "ที่ดินพร้อมสิ่งปลูกสร้าง",
+      "0",
+      "1",
+      "3.7",
+      "3,818,000.00 ",
+      " ทับยาว",
+      " ลาดกระบัง",
+      " กรุงเทพมหานคร"
+    ]
+  },
+  {
+    "raw": "LOM 17/68 - -\t9 - 1\tล.11986/2550\tที่ดินว่างเปล่า\t0...",
+    "onclick": "javascript:document.web2.submit();",
+    "hrefs": [],
+    "columns": [
+      "LOM 17/68 - -",
+      "9 - 1",
+      "ล.11986/2550",
+      "ที่ดินว่างเปล่า",
+      "0",
+      "0",
+      "91",
+      "910,000.00 ",
+      " ลำปลาทิว",
+      " ลาดกระบัง",
+      " กรุงเทพมหานคร"
+    ]
+  },
+  {
+    "raw": "LOM 17/68 - -\t11 - 1\tล.116/2550\tที่ดินว่างเปล่า\t0\t...",
+    "onclick": "javascript:document.web3.submit();",
+    "hrefs": [],
+    "columns": [
+      "LOM 17/68 - -",
+      "11 - 1",
+      "ล.116/2550",
+      "ที่ดินว่างเปล่า",
+      "0",
+      "1",
+      "2",
+      "2,472,000.00 ",
+      " หนองค้างพลู",
+      " หนองแขม",
+      " กรุงเทพมหานคร"
+    ]
+  },
+  {
+    "raw": "LOM 17/68 - -\t11 - 1\tล.116/2550\tที่ดินว่างเปล่า\t0\t...",
+    "onclick": "javascript:document.web4.submit();",
+    "hrefs": [],
+    "columns": [
+      "LOM 17/68 - -",
+      "11 - 1",
+      "ล.116/2550",
+      "ที่ดินว่างเปล่า",
+      "0",
+      "1",
+      "4",
+      "2,472,000.00 ",
+      " หนองค้างพลู",
+      " หนองแขม",
+      " กรุงเทพมหานคร"
+    ]
+  },
+  {
+    "raw": "LOM 17/68 - -\t11 - 1\tล.116/2550\tที่ดินว่างเปล่า\t0\t...",
+    "onclick": "javascript:document.web5.submit();",
+    "hrefs": [],
+    "columns": [
+      "LOM 17/68 - -",
+      "11 - 1",
+      "ล.116/2550",
+      "ที่ดินว่างเปล่า",
+      "0",
+      "1",
+      "3",
+      "2,472,000.00 ",
+      " หนองค้างพลู",
+      " หนองแขม",
+      " กรุงเทพมหานคร"
+    ]
+  }
+]

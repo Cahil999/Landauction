@@ -1,0 +1,9 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/scrape/detail/route": "/api/scrape/detail",
+  "/api/scrape/route": "/api/scrape",
+  "/asset/view/page": "/asset/view",
+  "/page": "/",
+  "/saved/page": "/saved"
+}

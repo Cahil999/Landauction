@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///Users/actse/Documents/landauction/src/app/constants/assetConstants.js"],"sourcesContent":["export const ASSET_TYPES = [\n    { label: 'ทุกประเภท (All)', value: '' },\n    { label: 'ที่ดินว่างเปล่า (Vacant Land)', value: '001' },\n    { label: 'ห้องชุด (Condominium)', value: '002' },\n    { label: 'ที่ดินพร้อมสิ่งปลูกสร้าง (Land with Building)', value: '003' },\n    { label: 'กรรมสิทธิ์ห้องชุด (Condo Ownership)', value: '004' },\n    { label: 'สิ่งปลูกสร้าง (Buildings)', value: '009' },\n    { label: 'สิทธิการเช่า (Leasehold)', value: '005' },\n    // Add other types as needed based on the scraped list\n];\n"],"names":[],"mappings":";;;;AAAO,MAAM,cAAc;IACvB;QAAE,OAAO;QAAmB,OAAO;IAAG;IACtC;QAAE,OAAO;QAAiC,OAAO;IAAM;IACvD;QAAE,OAAO;QAAyB,OAAO;IAAM;IAC/C;QAAE,OAAO;QAAiD,OAAO;IAAM;IACvE;QAAE,OAAO;QAAuC,OAAO;IAAM;IAC7D;QAAE,OAAO;QAA6B,OAAO;IAAM;IACnD;QAAE,OAAO;QAA4B,OAAO;IAAM;CAErD"}}]
+}

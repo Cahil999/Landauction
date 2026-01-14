@@ -1,0 +1,6 @@
+{
+  "/api/scrape/detail/route": "app/api/scrape/detail/route.js",
+  "/api/scrape/route": "app/api/scrape/route.js",
+  "/asset/view/page": "app/asset/view/page.js",
+  "/page": "app/page.js"
+}

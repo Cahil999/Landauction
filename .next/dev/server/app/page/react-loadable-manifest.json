@@ -1,0 +1,11 @@
+{
+  "[project]/src/components/MapComponent.js [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/components/MapComponent.js [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_11cd6a26._.js",
+      "static/chunks/src_components_MapComponent_fddb70a0.js",
+      "static/chunks/node_modules_leaflet_dist_leaflet_ef5f0413.css",
+      "static/chunks/src_components_MapComponent_ebd71716.js"
+    ]
+  }
+}
